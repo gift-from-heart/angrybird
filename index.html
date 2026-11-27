@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Saneey 💗</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blush:#ffd9e4; --peach:#ffeadb; --lav:#e8dcff; --plum:#4a2545; --berry:#e0457b; --paper:#fffaf6; --mint:#d7f5e6;
+  --hand:"Caveat","Comic Sans MS",cursive; --body:"Fredoka","Trebuchet MS",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--plum);line-height:1.55;
+  background:linear-gradient(170deg,var(--blush),var(--peach) 45%,var(--lav));background-attachment:fixed;min-height:100vh;overflow-x:hidden}
+main{max-width:720px;margin:0 auto;padding:28px 18px 80px;position:relative;z-index:1}
+section{margin-top:64px}
+h1,h2{font-family:var(--hand);font-weight:700;margin:0 0 8px;line-height:1.05}
+h1{font-size:clamp(3.4rem,15vw,5.6rem);color:var(--berry)}
+h2{font-size:clamp(2.2rem,8vw,3rem)}
+.sub{margin:0 0 20px;font-size:1.05rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:999px;padding:12px 22px;background:var(--berry);color:#fff;font-weight:600;box-shadow:0 6px 0 #b02e5c;transition:transform .12s,box-shadow .12s}
+button:active{transform:translateY(4px);box-shadow:0 2px 0 #b02e5c}
+button:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.ghost{background:#fff;color:var(--plum);box-shadow:0 6px 0 #d9c3cf}
+
+.hero{text-align:center;padding-top:28px}
+.hero .hi{font-family:var(--hand);font-size:1.8rem;margin:0}
+.meter{margin:26px auto 0;background:var(--paper);border-radius:28px;padding:22px 18px 24px;box-shadow:0 10px 30px rgba(224,69,123,.18)}
+.face{font-size:4.2rem;line-height:1;transition:transform .3s}
+.face.pop{transform:scale(1.25) rotate(-6deg)}
+.bar{height:22px;border-radius:99px;background:#f3e3ea;overflow:hidden;margin:14px 0 6px}
+.bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#ff8aa8,#e0457b);border-radius:99px;transition:width .5s}
+.meter output{display:block;font-family:var(--hand);font-size:1.7rem;min-height:2.2rem;line-height:1.1;margin:8px 0}
+.meter small{display:block;margin-bottom:14px;opacity:.75}
+
+.envs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.env{background:var(--paper);border-radius:18px;padding:18px 12px;text-align:center;cursor:pointer;border:0;box-shadow:0 6px 0 #ecd2dc;color:var(--plum);font-family:var(--body)}
+.env span{display:block;font-size:2.2rem}
+.env b{display:block;font-family:var(--hand);font-size:1.45rem;line-height:1.1;margin-top:4px;font-weight:700}
+.env:nth-child(odd){transform:rotate(-1.5deg)} .env:nth-child(even){transform:rotate(1.5deg)}
+.env:hover{transform:rotate(0) translateY(-3px)}
+dialog{border:0;padding:0;background:none;max-width:560px;width:calc(100% - 28px);max-height:88vh;overflow:visible}
+dialog::backdrop{background:rgba(74,37,69,.55)}
+.sheet{background:var(--paper);border-radius:6px 22px 22px 22px;padding:28px 24px 24px;max-height:86vh;overflow:auto;box-shadow:0 20px 50px rgba(0,0,0,.3);
+  background-image:repeating-linear-gradient(transparent 0 33px,#f3dfe6 33px 34px)}
+.sheet h3{font-family:var(--hand);font-size:2.1rem;margin:0 0 6px;color:var(--berry)}
+.sheet p{font-family:var(--hand);font-size:1.5rem;line-height:34px;margin:0 0 6px;font-weight:500}
+.sheet .sign{text-align:right;color:var(--berry);font-weight:700}
+.sheet button{margin-top:10px}
+
+.polas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px}
+.pola{background:#fff;padding:10px 10px 14px;border-radius:6px;box-shadow:0 8px 20px rgba(74,37,69,.18);text-align:center;margin:0}
+.pola img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:3px;background:var(--lav)}
+.pola figcaption{font-family:var(--hand);font-size:1.45rem;margin-top:8px;line-height:1.1}
+.pola:nth-child(3n+1){transform:rotate(-2deg)} .pola:nth-child(3n+2){transform:rotate(1.8deg)} .pola:nth-child(3n){transform:rotate(-1deg)}
+
+.coupons{display:grid;gap:14px}
+.coupon{display:flex;align-items:center;gap:14px;background:var(--paper);border:3px dashed var(--berry);border-radius:16px;padding:14px 16px;text-align:left;color:var(--plum);box-shadow:none;width:100%;font-weight:400}
+.coupon:active{transform:scale(.98);box-shadow:none}
+.coupon .e{font-size:2.2rem}
+.coupon b{display:block;font-size:1.1rem;font-weight:600}
+.coupon em{font-style:normal;font-size:.92rem;opacity:.85}
+.coupon.used{background:var(--mint);border-color:#5bb98b}
+.coupon.used b::after{content:" ✓ redeemed";color:#2e8a5e;font-size:.9rem}
+
+.reason{background:var(--paper);border-radius:22px;padding:24px 20px;text-align:center;box-shadow:0 10px 30px rgba(224,69,123,.15)}
+.reason p{font-family:var(--hand);font-size:1.9rem;line-height:1.2;margin:0 0 16px;min-height:5.2rem;display:flex;align-items:center;justify-content:center}
+
+.final{text-align:center}
+.row{display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap;min-height:120px;position:relative}
+#yes{font-size:1.2rem;padding:16px 30px}
+.answer{font-family:var(--hand);font-size:2rem;margin-top:14px;min-height:2.4rem;line-height:1.1}
+footer{text-align:center;margin-top:64px;font-family:var(--hand);font-size:1.6rem;line-height:1.2}
+
+.float{position:fixed;pointer-events:none;z-index:50;font-size:1.6rem;animation:up 1.8s ease-out forwards}
+@keyframes up{0%{opacity:1;transform:translate(0,0) scale(.6)}100%{opacity:0;transform:translate(var(--dx),-220px) scale(1.4) rotate(var(--r))}}
+.bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.bg span{position:absolute;bottom:-40px;opacity:.35;animation:drift linear infinite}
+@keyframes drift{to{transform:translateY(-115vh) rotate(25deg)}}
+@media (prefers-reduced-motion:reduce){.bg{display:none}.float{animation-duration:.01s}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true" id="bg"></div>
+<main>
+
+<header class="hero">
+  <p class="hi">Hi my love, hi my</p>
+  <h1>Saneey 🌸</h1>
+  <p class="sub">Isha Shah, this whole page is only for you.<br>Today you are allowed to be angry, tired, and dramatic. I still love you.</p>
+
+  <div class="meter">
+    <div class="face" id="face">😤</div>
+    <div class="bar"><i id="fill"></i></div>
+    <output id="msg">Anger level: 100%. Very valid. I’m listening.</output>
+    <small>Press the button. Each hug lowers it.</small>
+    <button id="hug" type="button">Send Saneey a hug 🤗</button>
+  </div>
+</header>
+
+<section>
+  <h2>Letters for you 💌</h2>
+  <p class="sub">Tap an envelope. Open the one that matches how you feel right now.</p>
+  <div class="envs" id="envs"></div>
+</section>
+
+<section>
+  <h2>My favourite human 📸</h2>
+  <p class="sub">Look how pretty you are. Yes, you, with the angry face too.</p>
+  <div class="polas" id="polas"></div>
+</section>
+
+<section>
+  <h2>Saneey’s care coupons 🎟️</h2>
+  <p class="sub">Free, valid today, no questions asked. Tap one to redeem it, then show me.</p>
+  <div class="coupons" id="coups"></div>
+</section>
+
+<section>
+  <h2>Why I love you 💖</h2>
+  <div class="reason">
+    <p id="reason">Tap the button and I’ll tell you one reason.</p>
+    <button id="why" type="button">Tell me one</button>
+  </div>
+</section>
+
+<section class="final">
+  <h2>One last question 🥺</h2>
+  <p class="sub">Are you still angry with me?</p>
+  <div class="row" id="row">
+    <button id="yes" type="button">No, I’m smiling now 😊</button>
+    <button id="no" type="button" class="ghost">Still a little 😒</button>
+  </div>
+  <div class="answer" id="answer"></div>
+</section>
+
+<footer>Made with all my love for Isha Shah, my Saneey 💗<br>You are my favourite person.</footer>
+</main>
+
+<dialog id="dlg"><div class="sheet" id="sheet"></div></dialog>
+
+<script>
+const $ = s => document.querySelector(s);
+
+/* floating emoji */
+function burst(x, y, n = 12){
+  const set = ['💗','💖','🌸','✨','🧸','🍫','💕'];
+  for(let i=0;i<n;i++){
+    const s = document.createElement('span');
+    s.className = 'float';
+    s.textContent = set[Math.floor(Math.random()*set.length)];
+    s.style.left = (x + Math.random()*60 - 30) + 'px';
+    s.style.top = (y + Math.random()*30 - 15) + 'px';
+    s.style.setProperty('--dx', (Math.random()*240 - 120) + 'px');
+    s.style.setProperty('--r', (Math.random()*80 - 40) + 'deg');
+    document.body.appendChild(s);
+    setTimeout(() => s.remove(), 1900);
+  }
+}
+const center = el => { const r = el.getBoundingClientRect(); return [r.left + r.width/2, r.top + r.height/2]; };
+document.addEventListener('click', e => { if(e.target.closest('button')) burst(e.clientX, e.clientY, 5); });
+
+/* background hearts */
+(() => {
+  const bg = $('#bg'), h = ['💗','💕','🌸','✨','💖'];
+  for(let i=0;i<14;i++){
+    const s = document.createElement('span');
+    s.textContent = h[i % h.length];
+    s.style.left = Math.random()*100 + '%';
+    s.style.fontSize = (16 + Math.random()*22) + 'px';
+    s.style.animationDuration = (16 + Math.random()*16) + 's';
+    s.style.animationDelay = (-Math.random()*20) + 's';
+    bg.appendChild(s);
+  }
+})();
+
+/* hug meter */
+let anger = 100;
+const steps = {
+  100:['😤','Anger level: 100%. Very valid. I’m listening.'],
+  80:['😠','80%. Okay okay, I’m sorry. Here’s a hug.'],
+  60:['😒','60%. Still grumpy? I’ll bring chocolate.'],
+  40:['🥺','40%. I see a tiny smile hiding there.'],
+  20:['🙂','20%. Almost there, my Saneey.'],
+  0:['🥰','0%. Smile detected! Best day ever.']
+};
+$('#hug').addEventListener('click', e => {
+  anger = anger === 0 ? 100 : anger - 20;
+  $('#fill').style.width = anger + '%';
+  $('#face').textContent = steps[anger][0];
+  $('#msg').textContent = steps[anger][1];
+  $('#face').classList.add('pop'); setTimeout(() => $('#face').classList.remove('pop'), 300);
+  e.target.textContent = anger === 0 ? 'Start again 🔄' : 'Send Saneey a hug 🤗';
+  if(anger === 0){ const [x,y] = center($('#face')); burst(x, y, 26); }
+});
+
+/* letters */
+const letters = [
+ {e:'😡', t:'Open when you’re angry', h:'My angry Saneey,', p:[
+  'First of all: you are allowed to be angry. I will never tell you to calm down, because that never helps and I know it.',
+  'Your body is working so hard right now, and you are still taking care of everyone around you. That makes you strong, not difficult.',
+  'If I did something that annoyed you, I’m sorry. If I didn’t, I’m still sorry, and I’ll still bring snacks.',
+  'You can be as grumpy as you want. I’m not going anywhere. I love every version of you: the sleepy one, the silly one, and the angry one too.',
+  'Take a deep breath, drink some water, and come here for a hug.']},
+ {e:'🩷', t:'Open when your tummy hurts', h:'My brave girl,', p:[
+  'I wish I could take your pain away and keep it for myself. Since I can’t, here is everything I can do.',
+  'Please drink something warm, use a hot water bottle, and rest. Nothing is more important than you feeling okay.',
+  'You don’t have to be productive today. You don’t have to reply fast. You don’t have to smile. You just have to be cozy.',
+  'If it hurts too much, please tell me, and please tell a doctor. Your health matters more than anything.',
+  'I’m proud of you for getting through this every single month. You are tougher than you think.']},
+ {e:'🥺', t:'Open when you miss me', h:'My Saneey,', p:[
+  'I miss you too. Probably more. Probably right now.',
+  'Close your eyes and imagine me hugging you really tight, with my chin on your head, refusing to let go.',
+  'Distance is only temporary, but what we have is not. Every day I choose you again.',
+  'Look at the photos on this page. That’s me, thinking about you.']},
+ {e:'😴', t:'Open when you can’t sleep', h:'Sleepy Saneey,', p:[
+  'Put your phone down after you read this. The world can wait until tomorrow.',
+  'Everything you’re worrying about will look smaller in the morning. And whatever it is, we’ll handle it together.',
+  'Think of three nice things from today, even tiny ones. Chocolate counts.',
+  'I’m sending you the softest blanket, the warmest hug, and a goodnight kiss. Sleep well, my love.']},
+ {e:'😊', t:'Open when you need a smile', h:'Hello, beautiful,', p:[
+  'Did you know your smile can fix a bad day? Mine, at least. Every time.',
+  'You are cute, funny, kind, and a little bit crazy, and I wouldn’t change a single thing.',
+  'Today’s fact: Saneey is the best girlfriend in the whole world. This is science, don’t argue.',
+  'Now smile for me. Just a tiny one. Yes, that one. I can feel it from here.']},
+ {e:'💍', t:'Open when you doubt us', h:'My forever person,', p:[
+  'If you ever wonder whether I love you, please read this again.',
+  'I love you when we laugh and I love you when we fight. Fighting doesn’t scare me. Losing you does.',
+  'You are not too much. You are not a burden. You are the best thing that happened to me.',
+  'We’ll keep growing, keep learning, and keep choosing each other. I promise.']}
+];
+const sign = 'Yours forever,<br>your person 💗';
+const dlg = $('#dlg'), sheet = $('#sheet');
+letters.forEach(l => {
+  const b = document.createElement('button');
+  b.className = 'env'; b.type = 'button';
+  b.innerHTML = `<span>${l.e}</span><b>${l.t}</b>`;
+  b.onclick = () => {
+    sheet.innerHTML = `<h3>${l.h}</h3>` + l.p.map(x => `<p>${x}</p>`).join('') +
+      `<p class="sign">${sign}</p><button type="button" id="close">Close with a hug 🤗</button>`;
+    dlg.showModal();
+    $('#close').onclick = () => dlg.close();
+  };
+  $('#envs').appendChild(b);
+});
+dlg.addEventListener('click', e => { if(e.target === dlg) dlg.close(); });
+
+/* photos (keep this file in the same folder as the pics) */
+const pics = [
+  ['pic 1.jpeg','My cutie'], ['pic2.jpeg','Pretty Saneey'], ['pic 3.jpeg','Look at that face'],
+  ['pic 4.jpeg','Us, my favourite'], ['pic7.jpeg','That smile, though']
+];
+$('#polas').innerHTML = pics.map(p =>
+  `<figure class="pola"><img src="${encodeURI(p[0])}" alt="${p[1]}" loading="lazy" onerror="this.closest('figure').style.display='none'"><figcaption>${p[1]}</figcaption></figure>`
+).join('');
+
+/* coupons */
+const coupons = [
+  ['🍫','One chocolate delivery','Any chocolate, any time, no limit today.'],
+  ['🛋️','Blanket + movie night','You pick the movie. I won’t complain once.'],
+  ['🫖','Hot water bottle service','Filled, delivered, and refilled when it gets cold.'],
+  ['🙊','A no-arguing pass','Today I’ll just say “yes, you’re right”.'],
+  ['🤗','Unlimited cuddles','Valid until you say stop. You won’t.'],
+  ['🍦','Ice cream date','Your favourite flavour, my treat.']
+];
+$('#coups').innerHTML = coupons.map(c =>
+  `<button type="button" class="coupon"><span class="e">${c[0]}</span><span><b>${c[1]}</b><em>${c[2]}</em></span></button>`).join('');
+document.querySelectorAll('.coupon').forEach(c => c.addEventListener('click', () => c.classList.toggle('used')));
+
+/* reasons */
+const reasons = [
+  'The way you laugh at your own jokes before the end.',
+  'You care about people so much, even when you pretend you don’t.',
+  'You make ordinary days feel special.',
+  'Your cute angry face. Please don’t tell anyone I said that.',
+  'You’re strong, even when you think you’re not.',
+  'You make me want to be a better person.',
+  'Your smile fixes everything.',
+  'You feel like home.',
+  'Because you are Saneey, and there’s only one of you.'
+];
+let ri = -1;
+$('#why').addEventListener('click', e => {
+  let n; do { n = Math.floor(Math.random()*reasons.length); } while(n === ri);
+  ri = n; $('#reason').textContent = reasons[n];
+  e.target.textContent = 'Tell me one more';
+});
+
+/* final question */
+const no = $('#no'), row = $('#row');
+const nos = ['Still a little 😒','Really? 🥺','Pleaaase? 🧸','I’ll bring chocolate 🍫','One more hug? 🤗','A tiny smile? 💗'];
+let ni = 0;
+function dodge(){
+  ni = (ni + 1) % nos.length; no.textContent = nos[ni];
+  const r = row.getBoundingClientRect();
+  no.style.position = 'absolute';
+  no.style.left = Math.max(0, Math.random()*(r.width - 190)) + 'px';
+  no.style.top = Math.max(0, Math.random()*(r.height - 50)) + 'px';
+}
+no.addEventListener('mouseenter', dodge);
+no.addEventListener('click', dodge);
+$('#yes').addEventListener('click', e => {
+  $('#answer').textContent = 'Yay!! You smiled, so I win. I love you, Saneey 💗';
+  no.style.display = 'none';
+  const [x,y] = center(e.target); burst(x, y, 40);
+});
+</script>
+</body>
+</html>
